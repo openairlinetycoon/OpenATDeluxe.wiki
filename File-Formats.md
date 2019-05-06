@@ -1,4 +1,4 @@
-# Graphic Data (.gli)
+# Graphic Data (.gli) from Airline Tycoon Deluxe
 All graphical data is written in the gl***.gli files.
 Those files are a collection of multiple GFX files.
 
