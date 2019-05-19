@@ -15,7 +15,7 @@ You can then place the room sprite and any other needed nodes as the child of th
 ## Mouse Interaction
 To let the user pick up an item, add an empty Node2D and add a MouseCollider Prefab as a child of that node. Resize the Node2D to the correct size.
 
-To let the user leave the room, add an empty Node2D and add a MouseColliderRoom Prefab as a child of that node. Resize the Node2D to the correct size and set the `Is Exit To Airport` Flag on the Collider to true, then set the `Room Scene Name` to "RoomAirport" _(NOT NEEDED IN NEXT UPDATE WHEN `IsExitToAirport` FLAG IS SET)_ or any other desired room. 
+To let the user leave the room, add an empty Node2D and add a MouseColliderRoom Prefab as a child of that node. Resize the Node2D to the correct size and set the `Is Exit To Airport` Flag on the Collider to true. If you want to go to a different room, then only set the name of the room in `Room Scene Name`.
 
 ## Connecting it to the Airport
 Its the same procedure as in exiting the room. Go to "RoomAirport.tscn", add an empty Node2D and add a MouseColliderRoom Prefab as a child of that node. Resize the Node2D to the correct size and set the `Room Scene Name` to the name of your new room
